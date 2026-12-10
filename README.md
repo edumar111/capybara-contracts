@@ -135,7 +135,7 @@ git clone --recursive https://github.com/edumar111/capybara-contracts
 cd capybara-contracts
 forge test                        # 101 tests
 FOUNDRY_PROFILE=ci forge test     # fuzz at 10,000 runs
-forge coverage --report summary
+forge coverage --report summary --no-match-test "test_gas_|test_stats_|coldStorage"   # gas tests need the optimizer
 forge test --gas-report
 ```
 

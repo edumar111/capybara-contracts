@@ -28,5 +28,6 @@ jobs:
         env:
           FOUNDRY_PROFILE: ci
 
+      # Coverage builds without the optimizer, so the gas-budget tests are left to the step above.
       - name: Coverage
-        run: forge coverage --report summary
+        run: forge coverage --report summary --no-match-test "test_gas_|test_stats_|coldStorage"

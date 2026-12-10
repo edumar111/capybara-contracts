@@ -92,7 +92,7 @@ were made:
 ```bash
 forge test                       # 101 tests
 FOUNDRY_PROFILE=ci forge test    # fuzz at 10,000 runs
-forge coverage --report summary
+forge coverage --report summary --no-match-test "test_gas_|test_stats_|coldStorage"
 forge test --gas-report
 slither . --filter-paths "lib/|test/|script/"
 ```
