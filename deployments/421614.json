@@ -1,0 +1,31 @@
+{
+  "chainId": 421614,
+  "contracts": {
+    "breeding": "0x8f37d38e39D2190ae08cfC0E8C79cE1059718A8D",
+    "creatureNFT": "0x2CAcd88293Ee28E3C0632Aef2B85A5cf585a5bde",
+    "entryPoint": "0x0000000071727De22E5E9d8BAf0edAc6f37da032",
+    "gamePaymaster": "0x55Ec1e4fA2257E5C61418Ae560da5757B14E5B0b",
+    "geneScience": "0xd68A1d5ccF800D3EaEef407e8a52A8925789967F",
+    "simpleAccountFactory": "0xf702c6D9F87bd76C5ddeCCdaC5f6968F51a9cEfC",
+    "vrfCoordinator": "0x5CE8D5A2BC84beb22a398CCA51996F7930313D61"
+  },
+  "deployedAt": 336601775,
+  "genesis": {
+    "firstTokenId": 1,
+    "lastTokenId": 50,
+    "minted": 50
+  },
+  "roles": {
+    "anchor": "0xc7f7c304A421AdE655933f6Be7a7037310E13a8a",
+    "attester": "0x25feE7962d1D250291d9209cDd4e6197eE535065",
+    "deployer": "0x5A685864f789f24d81a8a98D3629B1FaeD820cdB",
+    "genesisMinter": "0x6fdDF427760Ed4Cf3B39d0aFBeeFcE98fF4E7529",
+    "genesisVault": "0x6fdDF427760Ed4Cf3B39d0aFBeeFcE98fF4E7529",
+    "paymasterSigner": "0x575D3E0dDE8d4141594E929dD7D9939d561cB567"
+  },
+  "vrf": {
+    "keyHash": "0x1770bdc7eec7771f7ba4ffd640f34260d7f095b79c92d34a5b2551d6f6cfd2be",
+    "mock": false,
+    "subscriptionId": "65232923698857670481478306255075807977893252730965496032120193360073533742235"
+  }
+}
