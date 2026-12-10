@@ -194,7 +194,7 @@ Chainlink VRF v2.5 · Arbitrum Sepolia · Pimlico bundler.
 
 ## More
 
-Part of my blockchain portfolio: [github.com/edumar111/blockhain-porfolio](https://github.com/edumar111/blockhain-porfolio).
+Part of my blockchain portfolio: [github.com/edumar111/blockchain-portfolio](https://github.com/edumar111/blockchain-portfolio).
 
 ## License
 
